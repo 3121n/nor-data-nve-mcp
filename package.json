@@ -1,0 +1,42 @@
+{
+  "name": "@drist/nve-mcp",
+  "version": "0.1.0",
+  "description": "MCP server som wrapper NVE sine åpne kartdata (kart.nve.no): flomaktsomhet, flomsoner, skredaktsomhet (snø/stein, jord/flomskred) og kvikkleire",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "drist-nve-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "nve",
+    "flom",
+    "skred",
+    "kvikkleire",
+    "aktsomhet",
+    "norway"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "@types/node": "^22.10.0"
+  }
+}
