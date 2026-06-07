@@ -1,0 +1,23 @@
+{
+    "$schema": "https://apify.com/schemas/v1/actor.ide.json",
+    "actorSpecification": 1,
+    "name": "nve-mcp",
+    "title": "NVE Norwegian flood & landslide MCP server",
+    "description": "MCP server exposing Norwegian flood and landslide hazard data from NVE (kart.nve.no): flood awareness zones, 200-year flood zones, snow/rock, soil/debris and quick-clay landslide hazard. Point lookups by WGS84 coordinate.",
+    "version": "0.1",
+    "buildTag": "latest",
+    "usesStandbyMode": true,
+    "meta": {
+        "templateId": "ts-mcp-empty"
+    },
+    "input": {
+        "title": "NVE MCP server input",
+        "description": "This MCP server runs in Standby mode and takes no run input; clients connect over the Streamable HTTP transport at /mcp.",
+        "type": "object",
+        "schemaVersion": 1,
+        "properties": {},
+        "required": []
+    },
+    "dockerfile": "./Dockerfile",
+    "webServerMcpPath": "/mcp"
+}

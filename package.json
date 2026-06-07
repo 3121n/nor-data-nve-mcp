@@ -1,7 +1,7 @@
 {
-  "name": "@drist/nve-mcp",
-  "version": "0.1.0",
-  "description": "MCP server som wrapper NVE sine åpne kartdata (kart.nve.no): flomaktsomhet, flomsoner, skredaktsomhet (snø/stein, jord/flomskred) og kvikkleire",
+  "name": "@nor-data/nve-mcp",
+  "version": "0.1.1",
+  "description": "MCP server exposing Norwegian flood and landslide hazard data from NVE (Norges vassdrags- og energidirektorat): flood awareness zones, 200-year flood zones, and snow/rock, soil/debris and quick-clay landslide hazard, as point lookups by WGS84 coordinate.",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
@@ -9,7 +9,8 @@
   },
   "files": [
     "dist",
-    "README.md"
+    "README.md",
+    "LISTING.md"
   ],
   "scripts": {
     "build": "tsc",
@@ -19,15 +20,27 @@
   "publishConfig": {
     "access": "public"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3121n/nor-data-nve-mcp.git"
+  },
+  "homepage": "https://github.com/3121n/nor-data-nve-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/3121n/nor-data-nve-mcp/issues"
+  },
   "keywords": [
     "mcp",
     "model-context-protocol",
+    "norway",
     "nve",
+    "flood",
+    "landslide",
+    "geodata",
     "flom",
     "skred",
     "kvikkleire",
     "aktsomhet",
-    "norway"
+    "natural-hazard"
   ],
   "license": "MIT",
   "dependencies": {
@@ -35,8 +48,15 @@
     "zod": "^3.23.8"
   },
   "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
     "tsx": "^4.19.2",
-    "typescript": "^5.6.3",
-    "@types/node": "^22.10.0"
+    "typescript": "^5.6.3"
+  },
+  "optionalDependencies": {
+    "apify": "^3.7.0",
+    "express": "^5.1.0",
+    "cors": "^2.8.5"
   }
 }

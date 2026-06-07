@@ -1,0 +1,12 @@
+{
+    "actor-start": {
+        "eventTitle": "Actor start",
+        "eventDescription": "Flat fee charged once when the MCP server starts a run (per Standby session).",
+        "eventPriceUsd": 0.001
+    },
+    "tool-call": {
+        "eventTitle": "MCP tool call",
+        "eventDescription": "Charged for each MCP tool call (hent_flomaktsomhet or hent_skredaktsomhet) — one NVE point lookup.",
+        "eventPriceUsd": 0.002
+    }
+}

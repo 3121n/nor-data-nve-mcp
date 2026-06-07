@@ -1,4 +1,4 @@
-# @drist/nve-mcp
+# @nor-data/nve-mcp
 
 MCP-server som wrapper NVE sine åpne kartdata (kart.nve.no/enterprise ArcGIS REST) for punktoppslag på naturfare. Bygget for Konsept 12 («Hva gjør naboene?») — feltene `flood_risk` og `landslide_risk` i 12-feltmatrisen.
 
