@@ -1,6 +1,6 @@
 {
   "name": "@nor-data/nve-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "MCP server exposing Norwegian flood and landslide hazard data from NVE (Norges vassdrags- og energidirektorat): flood awareness zones, 200-year flood zones, and snow/rock, soil/debris and quick-clay landslide hazard, as point lookups by WGS84 coordinate.",
   "type": "module",
   "main": "dist/index.js",
@@ -58,5 +58,6 @@
     "apify": "^3.7.0",
     "express": "^5.1.0",
     "cors": "^2.8.5"
-  }
+  },
+  "mcpName": "io.github.3121n/nve-mcp"
 }
